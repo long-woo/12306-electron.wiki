@@ -1,6 +1,6 @@
 Welcome to the 12306-electron wiki!
 
-开发也有段时间了，基本是在业余时间一点点完成各个功能的。由于我是直接用[electron-vue](https://github.com/SimulatedGREG/electron-vue)（基于vue来构造 electron 应用程序的样板代码）来创建的项目，为我减少了很多工作，在这里非常感谢[@SimulatedGREG](https://simulatedgreg.github.io/)。
+开发也有段时间了，基本是在业余时间一点点完成各个功能的。由于是直接用[electron-vue](https://github.com/SimulatedGREG/electron-vue)（基于vue来构造 electron 应用程序的样板代码）来创建的项目，为我减少了很多工作，在这里非常感谢[@SimulatedGREG](https://simulatedgreg.github.io/)。
 ### 填坑 ###
 > 开发过程中也遇到一些小坑，比如：
 - **提交订单时（onfirmPassenger/confirmSingleForQueueAsys），提示出票失败**<br />
